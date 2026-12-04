@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سبّح · تطبيق التسبيح الصوتي</title><meta name="description" content="سبّح: تطبيق تسبيح بالصوت يعد أذكارك لحظة بلحظة، مع مواقيت الصلاة والأذان وإحصائيات ومستويات.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,Tahoma,"Segoe UI",sans-serif;color:#fff;background:#04201a;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,#07142e 0%,#0b3d33 55%,#146b55 100%)}
+.pat{position:fixed;inset:0;z-index:-1;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90' fill='none' stroke='%23fff' stroke-width='1.6'%3E%3Crect x='20' y='20' width='50' height='50'/%3E%3Crect x='20' y='20' width='50' height='50' transform='rotate(45 45 45)'/%3E%3Ccircle cx='45' cy='45' r='9'/%3E%3C/svg%3E")}
+.star{position:fixed;width:3px;height:3px;border-radius:50%;background:#fff;z-index:-1;animation:tw 3s infinite ease-in-out}
+@keyframes tw{50%{opacity:.1;transform:scale(.5)}}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{text-align:center;padding:56px 0 30px;position:relative}
+.moon{width:96px;height:96px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7d6,#f1d27a);animation:mg 4s infinite ease-in-out}
+@keyframes mg{0%,100%{box-shadow:0 0 50px 14px #f6dd8e55}50%{box-shadow:0 0 90px 34px #f6dd8e99}}
+h1{font-size:64px;margin:18px 0 0;color:#f2c75c;text-shadow:0 4px 30px #0008;animation:up .8s both}
+.tag{font-size:22px;line-height:1.7;margin:10px auto 0;max-width:520px;opacity:.95;animation:up .8s .15s both}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.dl{display:inline-flex;align-items:center;gap:12px;margin-top:28px;background:#f2c75c;color:#10352c;font-size:24px;font-weight:800;padding:18px 40px;border-radius:50px;text-decoration:none;box-shadow:0 10px 40px #f2c75c55;animation:up .8s .3s both,bt 2.6s 1.2s infinite}
+@keyframes bt{50%{transform:scale(1.045);box-shadow:0 14px 56px #f2c75c88}}
+.dl svg{width:28px;height:28px}
+.meta{margin-top:14px;font-size:15px;opacity:.75}
+.lants{position:absolute;top:0;left:0;right:0;height:130px;pointer-events:none}
+.lants svg{position:absolute;top:0;transform-origin:top center;animation:sw 3.4s infinite ease-in-out}
+@keyframes sw{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.card{background:#ffffff18;border:1.5px solid #ffffff30;border-radius:22px;padding:20px;margin:16px 0;backdrop-filter:blur(6px)}
+.card h2{margin:0 0 10px;color:#f2c75c;font-size:22px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feat div{background:#ffffff14;border-radius:16px;padding:14px;font-size:17px;line-height:1.5}.feat b{display:block;color:#f2c75c;font-size:18px;margin-bottom:4px}
+.lv{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.lv img{width:56px;height:64px;border-radius:50%;box-shadow:0 0 0 3px #f2c75c}
+ol{margin:0;padding-inline-start:22px;font-size:18px;line-height:1.9}
+.mosque{display:block;width:100%;height:auto;color:#031a15;margin-top:30px}
+footer{text-align:center;padding:0 0 30px;font-size:13px;opacity:.6;background:#031a15;margin:-1px 0 0;padding-top:10px}
+@media(max-width:480px){h1{font-size:52px}.feat{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bg"></div><div class="pat"></div>
+<div class="wrap">
+ <header class="hero">
+  <div class="lants"><svg style="left:6%" width="40" height="110" viewBox="0 0 34 80"><path d="M17 0v22" stroke="#f2c75c" stroke-width="2"/><path d="M8 22h18l3 8v22a12 12 0 0 1-24 0V30z" fill="#f2c75c"/><rect x="11" y="34" width="12" height="26" rx="6" fill="#fff7c8"/></svg><svg style="right:6%;animation-delay:-1.6s" width="40" height="110" viewBox="0 0 34 80"><path d="M17 0v22" stroke="#f2c75c" stroke-width="2"/><path d="M8 22h18l3 8v22a12 12 0 0 1-24 0V30z" fill="#f2c75c"/><rect x="11" y="34" width="12" height="26" rx="6" fill="#fff7c8"/></svg></div>
+  <div class="moon"></div>
+  <h1>سبّح</h1>
+  <p class="tag">سبّح بصوتك والتطبيق يعد أذكارك لحظة بلحظة. أذان، مواقيت صلاة، إحصائيات، ومستويات بصور.</p>
+  <a class="dl" id="dl" href="sabbih.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>تحميل التطبيق</a>
+  <div class="meta" id="meta">ملف APK · أندرويد 7 أو أحدث</div>
+ </header>
+ <div class="card"><h2>إيه اللي في التطبيق؟</h2><div class="feat">
+  <div><b>عد بالصوت</b>قُل سبحان الله أو أستغفر الله والعداد يعد في نفس اللحظة.</div>
+  <div><b>الصلاة والأذان</b>عد تنازلي للصلاة الجاية، وأذان وتذكير قبل الصلاة.</div>
+  <div><b>إحصائيات بشكل الغابة</b>شجرة تكبر كل يوم كل ما تقرّب من هدفك.</div>
+  <div><b>ستريك وإنجازات</b>أيام متتالية، تحديات يومية، وتجميدات للستريك.</div>
+  <div><b>20 رتبة بصور</b>من بذرة النور لحد نور الذاكرين، وبعدها المستوى يفضل يزيد.</div>
+  <div><b>أذكارك أنت</b>أضف أي ذكر وحدد الكلمات اللي يتعرف عليها.</div></div></div>
+ <div class="card"><h2>رتب التطبيق</h2><div class="lv"><img src="img/lv01.jpg" alt=""><img src="img/lv05.jpg" alt=""><img src="img/lv10.jpg" alt=""><img src="img/lv15.jpg" alt=""><img src="img/lv20.jpg" alt=""></div></div>
+ <div class="card"><h2>طريقة التثبيت</h2><ol><li>اضغط زر التحميل.</li><li>افتح الملف بعد ما يخلص.</li><li>لو الموبايل سأل، اسمح بالتثبيت من المتصفح.</li><li>لو عندك نسخة قديمة، ركّب فوقها وبياناتك هتفضل.</li></ol></div>
+</div>
+<svg class="mosque" viewBox="0 0 480 150" preserveAspectRatio="xMidYMax slice" fill="currentColor"><rect x="0" y="128" width="480" height="22"/><path d="M150 128V88a42 42 0 0 1 84 0v40z"/><rect x="188" y="38" width="8" height="14"/><circle cx="192" cy="34" r="5"/><path d="M60 128V86a24 24 0 0 1 48 0v42z"/><path d="M300 128V96a30 30 0 0 1 60 0v32z"/><rect x="20" y="40" width="16" height="88"/><path d="M18 40l10-26 10 26z"/><rect x="428" y="30" width="18" height="98"/><path d="M426 30l11-30 11 30z"/></svg>
+<footer>سبّح · الأذان من Wikimedia Commons (CC0 وملك عام)</footer>
+<script>
+for(var i=0;i<50;i++){var s=document.createElement('div');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*70+'%';s.style.animationDelay=Math.random()*3+'s';document.body.appendChild(s)}
+fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('meta').textContent='الإصدار '+j.name+' · ملف APK · أندرويد 7 أو أحدث'}).catch(function(){});
+</script></body></html>
